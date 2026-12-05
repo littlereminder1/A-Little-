@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Little Energy Boost 🌱</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&family=Caveat:wght@400;600;700&family=Indie+Flower&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 1 — A LITTLE SURPRISE                                   -->
+  <!-- ============================================================ -->
+  <section id="page-1" class="page page-active">
+    <!-- Floating background decorations -->
+    <div class="bg-doodles">
+      <span class="doodle doodle-leaf d1">🌿</span>
+      <span class="doodle doodle-leaf d2">🍃</span>
+      <span class="doodle d3">✦</span>
+      <span class="doodle d4">✧</span>
+      <span class="doodle doodle-leaf d5">🌱</span>
+      <span class="doodle d6">❋</span>
+      <span class="doodle d7">✦</span>
+      <span class="doodle doodle-leaf d8">🍃</span>
+      <span class="doodle d9">✧</span>
+      <span class="doodle d10">❋</span>
+      <span class="doodle doodle-leaf d11">🌿</span>
+      <span class="doodle d12">✦</span>
+    </div>
+
+    <div class="page1-content">
+      <p class="page1-hint handwritten">pssst... ada sesuatu buat kamu!</p>
+
+      <!-- Envelope -->
+      <div class="envelope-wrapper" id="envelopeWrapper">
+        <div class="envelope" id="envelope">
+          <!-- Envelope flap top -->
+          <div class="env-flap" id="envFlap"></div>
+          <!-- Envelope body -->
+          <div class="env-body">
+            <div class="env-left-fold"></div>
+            <div class="env-right-fold"></div>
+            <div class="env-bottom-fold"></div>
+            <div class="env-seal" id="envSeal">
+              <span class="seal-icon">🌱</span>
+            </div>
+          </div>
+          <!-- Letter inside -->
+          <div class="env-letter" id="envLetter">
+            <span class="letter-preview">💌</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="page1-sub">Kayaknya kamu butuh <em>little surprise</em> hari ini.</p>
+
+      <button class="btn-primary" id="openEnvelopeBtn">OPEN IT!</button>
+    </div>
+
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 2 — HEY, YOU DID IT!                                    -->
+  <!-- ============================================================ -->
+  <section id="page-2" class="page">
+    <div class="bg-doodles bg-doodles-p2">
+      <span class="doodle d1">⭐</span>
+      <span class="doodle d2">🌟</span>
+      <span class="doodle d3">✦</span>
+      <span class="doodle doodle-leaf d4">🌿</span>
+      <span class="doodle d5">✧</span>
+      <span class="doodle d6">🏅</span>
+      <span class="doodle d7">⭐</span>
+      <span class="doodle d8">✦</span>
+    </div>
+
+    <div class="page2-content">
+      <div class="page2-header">
+        <p></p>
+        <h1 class="heading-xl">HEY, LOOK AT YOU!!</h1>
+        <p class="subheading">First of all, boleh nggak kita kasih apresiasi sebentar?</p>
+      </div>
+
+      <div class="letter-card page2-letter">
+        <div class="letter-inner">
+          <p>Setelah melewati persiapan sidang, revisi laporan yang menguras tenaga, presentasi, dan segala macam drama perkuliahan...</p>
+          <p class="highlight-text">FINALLY, YOU MADE IT THROUGH ALL OF THAT!</p>
+          <p>Serius deh, itu bukan hal yang sedikit. Ada banyak waktu, tenaga, pikiran, dan effort yang udah kamu keluarin buat sampai di titik ini.</p>
+          <p>Jadi sebelum mikirin hal berikutnya, coba kasih apresiasi sedikit buat diri sendiri.</p>
+          <p class="italic-text">Because you actually did a great job!</p>
+        </div>
+
+        <div class="achievement-card">
+          <div class="achievement-icon">🏆</div>
+          <div class="achievement-text">
+            <span class="achievement-label">ACHIEVEMENT UNLOCKED</span>
+            <span class="achievement-title">Survived the academic chaos!</span>
+          </div>
+          <div class="achievement-shine"></div>
+        </div>
+      </div>
+
+      <div class="page2-deco">
+        <span class="deco-star s1">⭐</span>
+        <span class="deco-star s2">🌟</span>
+        <span class="deco-star s3">✨</span>
+      </div>
+
+      <button class="btn-primary btn-next" data-target="page-3">Next →</button>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 3 — TIME TO RECHARGE                                    -->
+  <!-- ============================================================ -->
+  <section id="page-3" class="page">
+    <div class="bg-doodles bg-doodles-p3">
+      <span class="doodle doodle-leaf d1">🍃</span>
+      <span class="doodle doodle-leaf d2">🌿</span>
+      <span class="doodle d3">☁️</span>
+      <span class="doodle d4">✦</span>
+      <span class="doodle doodle-leaf d5">🌱</span>
+      <span class="doodle d6">☁️</span>
+      <span class="doodle d7">✧</span>
+      <span class="doodle doodle-leaf d8">🍃</span>
+    </div>
+
+    <div class="page3-content">
+      <p></p>
+      <h2 class="heading-lg">Okay, now it's time to recharge.</h2>
+
+      <div class="letter-card page3-letter">
+        <p>Kayaknya akhir-akhir ini energi kamu udah kepakai banyak banget, yaa?</p>
+        <p>Mulai dari persiapan sidang, revisian laporan, presentasi, sampai hal-hal kecil lainnya yang mungkin bikin kepala penuh.</p>
+        <p>Dan sekarang mungkin rasanya cuma pengen diam, nggak ngapa-ngapain, atau sekadar menikmati waktu tanpa harus mikirin sesuatu.</p>
+        <p class="highlight-text-sm">And that's totally okay!</p>
+        <p>Nggak harus setiap hari produktif. Nggak harus selalu punya semangat buat melakukan sesuatu.</p>
+        <p>Kalau sekarang lagi nggak mood, ya nggak apa-apa. Kalau lagi pengen istirahat, istirahat aja.</p>
+        <p class="italic-text">You deserve a little break, too.</p>
+      </div>
+
+      <div class="reminder-cards-grid">
+        <div class="reminder-card" data-msg="Nggak harus kuat setiap saat. Boleh capek, boleh ngeluh, boleh minta tolong. That's what makes you human. 💚">
+          <span class="reminder-icon">💪</span>
+          <p>"Nggak harus selalu strong lohhh."</p>
+          <span class="tap-hint">tap to open →</span>
+        </div>
+        <div class="reminder-card" data-msg="Low battery = time to recharge. Jangan paksa diri terus jalan kalau memang butuh di-charge dulu. Plug yourself in! 🔋">
+          <span class="reminder-icon">🔋</span>
+          <p>"Your battery is low. Please recharge."</p>
+          <span class="tap-hint">tap to open →</span>
+        </div>
+        <div class="reminder-card" data-msg="Hari-hari nggak produktif bukan hari yang sia-sia. Rest IS productive. Tubuh dan pikiranmu sedang memulihkan diri. ✨">
+          <span class="reminder-icon">📅</span>
+          <p>"Hari ini nggak produktif? It's okay!"</p>
+          <span class="tap-hint">tap to open →</span>
+        </div>
+        <div class="reminder-card" data-msg="Nggak ada yang mewajibkan kamu buat buru-buru. Semuanya bisa dilakukan pelan-pelan. No deadline for healing. 🌿">
+          <span class="reminder-icon">🕰️</span>
+          <p>"Take your time, no need to rush."</p>
+          <span class="tap-hint">tap to open →</span>
+        </div>
+        <div class="reminder-card" data-msg="Kamu udah effort lebih dari cukup hari ini. Seriously. Nggak perlu nambah lagi. Udah boleh berhenti sejenak. 🌱">
+          <span class="reminder-icon">✅</span>
+          <p>"You did enough. Seriously."</p>
+          <span class="tap-hint">tap to open →</span>
+        </div>
+      </div>
+
+      <button class="btn-primary btn-next" data-target="page-4">Next →</button>
+    </div>
+
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 4 — YOUR LITTLE RECHARGE KIT                           -->
+  <!-- ============================================================ -->
+  <section id="page-4" class="page">
+    <div class="bg-doodles bg-doodles-p4">
+      <span class="doodle d1">☕</span>
+      <span class="doodle doodle-leaf d2">🌿</span>
+      <span class="doodle d3">✦</span>
+      <span class="doodle d4">🫖</span>
+      <span class="doodle doodle-leaf d5">🍃</span>
+      <span class="doodle d6">✧</span>
+      <span class="doodle d7">🌙</span>
+      <span class="doodle d8">✦</span>
+    </div>
+
+    <div class="page4-content">
+      <div class="page4-header">
+        <h2 class="heading-lg">Here's your little recharge kit 🍵</h2>
+        <p class="subheading-sm">Beberapa rekomendasi aktivitas buat mengembalikan energi kamu.</p>
+      </div>
+
+      <div class="kit-cards-grid">
+        <div class="kit-card" data-index="0">
+          <div class="kit-card-front">
+            <span class="kit-number">01</span>
+            <span class="kit-emoji">😴</span>
+            <h3>SLEEP MORE</h3>
+            <p>Get some rest. You've earned it.</p>
+          </div>
+          <div class="kit-card-back">
+            <span class="kit-emoji-back">💤</span>
+            <p>Kayaknya tubuh kamu lagi minta jatah tidur tambahan. Jadi, please get some good sleep!</p>
+          </div>
+        </div>
+
+        <div class="kit-card" data-index="1">
+          <div class="kit-card-front">
+            <span class="kit-number">02</span>
+            <span class="kit-emoji">🍜</span>
+            <h3>EAT SOMETHING NICE</h3>
+            <p>Treat yourself, me timee.</p>
+          </div>
+          <div class="kit-card-back">
+            <span class="kit-emoji-back">🍰</span>
+            <p>Jangan lupa makan enak, apalagi buahh lohhh. Anggap aja ini self-reward kecil setelah semua perjuangan kemarin.</p>
+          </div>
+        </div>
+
+        <div class="kit-card" data-index="2">
+          <div class="kit-card-front">
+            <span class="kit-number">03</span>
+            <span class="kit-emoji">🛋️</span>
+            <h3>DO ABSOLUTELY NOTHING</h3>
+            <p>Yes, literally nothing.</p>
+          </div>
+          <div class="kit-card-back">
+            <span class="kit-emoji-back">😌</span>
+            <p>Nggak ada revisian, nggak ada deadline, nggak ada mikirin tugas. Just chill yaa!</p>
+          </div>
+        </div>
+
+        <div class="kit-card" data-index="3">
+          <div class="kit-card-front">
+            <span class="kit-number">04</span>
+            <span class="kit-emoji">🎬</span>
+            <h3>WATCH SOMETHING FUN</h3>
+            <p>Movies, series, videos — your pick!</p>
+          </div>
+          <div class="kit-card-back">
+            <span class="kit-emoji-back">🍿</span>
+            <p>Putar film, series, atau video random yang bisa bikin kamu ketawa. Time to enjoy yourself!</p>
+          </div>
+        </div>
+
+        <div class="kit-card" data-index="4">
+          <div class="kit-card-front">
+            <span class="kit-number">05</span>
+            <span class="kit-emoji">🧘</span>
+            <h3>TAKE A DEEP BREATH</h3>
+            <p>Slow down. It's okay.</p>
+          </div>
+          <div class="kit-card-back">
+            <span class="kit-emoji-back">🌬️</span>
+            <p>Tarik napas dulu. Pelan-pelan aja, nggak semua hal harus selesai hari ini juga kann.</p>
+          </div>
+        </div>
+
+        <div class="kit-card" data-index="5">
+          <div class="kit-card-front">
+            <span class="kit-number">06</span>
+            <span class="kit-emoji">🌸</span>
+            <h3>ENJOY YOUR LITTLE MOMENT</h3>
+            <p>Whatever makes you happy.</p>
+          </div>
+          <div class="kit-card-back">
+            <span class="kit-emoji-back">✨</span>
+            <p>Do whatever makes you happy. Even doing nothing counts!</p>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn-primary btn-next" data-target="page-5">Next →</button>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 5 — ONE LAST REMINDER                                   -->
+  <!-- ============================================================ -->
+  <section id="page-5" class="page">
+    <div class="bg-doodles bg-doodles-p5">
+      <span class="doodle doodle-leaf d1">🍃</span>
+      <span class="doodle d2">🌸</span>
+      <span class="doodle d3">✦</span>
+      <span class="doodle doodle-leaf d4">🌿</span>
+      <span class="doodle d5">🌸</span>
+      <span class="doodle d6">✧</span>
+    </div>
+
+    <div class="page5-content">
+      <h2 class="heading-lg page5-title">One last thing...</h2>
+
+      <div class="handwritten-letter-wrap">
+        <!-- Sticky note decorations -->
+        <div class="sticky-note sn1 handwritten">you got this! 💪</div>
+        <div class="sticky-note sn2 handwritten">take it easy~</div>
+        <div class="sticky-note sn3 handwritten">🌱 grow at<br>your own pace</div>
+
+        <p></p>
+        <!-- Main letter -->
+        <div class="handwritten-letter">
+          <div class="letter-lines">
+            <p class="letter-salutation handwritten">Hey, kamuu, iyaa kamuu!</p>
+            <p>Aku cuma mau bilang kalau kamu udah melewati banyak hal akhir-akhir ini.</p>
+            <p>Persiapan sidang, revisian laporan, presentasi, dan semua hal yang mungkin bikin kamu capek secara fisik maupun pikiran.</p>
+            <p>Mungkin setelah semuanya selesai, sekarang kamu malah ngerasa kehilangan energi atau bingung mau ngapain. <em>And that's completely fine.</em></p>
+            <p>Kamu nggak harus buru-buru kembali produktif. Nggak harus langsung punya semangat untuk melakukan banyak hal, apalagi langsung belajar UAS.</p>
+            <p class="letter-emphasis">Take your time, ya.</p>
+            <p>Kalau mau tidur, tidur aja. Kalau mau rebahan seharian, go ahead. Kalau mau menikmati waktu tanpa memikirkan apa pun, please do it.</p>
+            <p>Jangan lupa kalau kamu juga perlu dikasih waktu buat istirahat, bukan cuma terus-terusan dituntut buat menyelesaikan sesuatu.</p>
+            <p>And hey, jangan lupa bangga sama diri sendiri. Kamu udah berusaha sejauh ini, dan itu bukan sesuatu yang bisa dianggap biasa aja.</p>
+            <p>Semoga setelah ini hari-hari kamu lebih ringan, mood kamu pelan-pelan membaik, dan energinya bisa terkumpul lagi.</p>
+            <p class="letter-emphasis">No pressure, no rush.</p>
+            <p>Just take it easy, okay?</p>
+            <p class="letter-sign handwritten">You did well. Really well. 🌱</p>
+          </div>
+
+          <!-- Doodles on letter -->
+          <div class="letter-doodle ld1">✿</div>
+          <div class="letter-doodle ld2">⋆</div>
+          <div class="letter-doodle ld3">✦</div>
+        </div>
+
+        <p class="letter-footer handwritten">Sending you a little reminder to take care of yourself.</p>
+      </div>
+
+      <button class="btn-primary btn-next" data-target="page-6">Next →</button>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PAGE 6 — WELCOME TO YOUR RECHARGE ERA                        -->
+  <!-- ============================================================ -->
+  <section id="page-6" class="page">
+    <div class="bg-doodles bg-doodles-p6">
+      <span class="doodle d1">🌸</span>
+      <span class="doodle doodle-leaf d2">🌿</span>
+      <span class="doodle d3">⭐</span>
+      <span class="doodle d4">🌸</span>
+      <span class="doodle d5">✦</span>
+      <span class="doodle doodle-leaf d6">🍃</span>
+      <span class="doodle d7">🌟</span>
+      <span class="doodle d8">🌸</span>
+      <span class="doodle d9">✧</span>
+      <span class="doodle doodle-leaf d10">🌱</span>
+      <span class="doodle d11">⭐</span>
+      <span class="doodle d12">🌸</span>
+    </div>
+
+    <div class="page6-content">
+      <div class="page6-header">
+        <div class="sleeping-character">😴</div>
+        <h1 class="heading-xl heading-celebration">CONGRATULATIONS!!</h1>
+        <p class="subheading-celebration">YOU SURVIVED THE ACADEMIC CHAOS!</p>
+      </div>
+
+      <div class="done-list">
+        <div class="done-item">
+          <span class="done-label">Sidang?</span>
+          <span class="done-badge">DONE ✓</span>
+        </div>
+        <div class="done-item">
+          <span class="done-label">Revisi?</span>
+          <span class="done-badge">DONE ✓</span>
+        </div>
+        <div class="done-item">
+          <span class="done-label">Presentasi?</span>
+          <span class="done-badge">DONE ✓</span>
+        </div>
+        <div class="waiting-item">
+          <span class="waiting-label">UAS?</span>
+          <span class="waiting-badge">Waiting...</span>
+        </div>
+      </div>
+
+      <div class="whats-next-card">
+        <p class="whats-next-q handwritten">Now, what's next?</p>
+        <p class="whats-next-a">REST. EAT. SLEEP. REPEAT.</p>
+      </div>
+
+      <p class="era-text">Officially entering your <strong>recharge era</strong>. 🌱</p>
+      <p class="era-sub">Semoga besok-besok lebih banyak happy moments, tidur yang cukup, makanan enak, dan tentunya lebih sedikit drama perkuliahan.</p>
+      <p class="era-sub">Sekarang rest duluu, baru nanti mulai lagi persiapan uasnya yaa!!</p>
+      <button class="btn-primary btn-activate" id="restModeBtn">ACTIVATE REST MODE</button>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- GLOBAL UI                                                     -->
+  <!-- ============================================================ -->
+
+  <!-- Progress dots -->
+  <nav class="progress-nav" id="progressNav">
+    <button class="prog-dot active" data-page="page-1" aria-label="Page 1"></button>
+    <button class="prog-dot" data-page="page-2" aria-label="Page 2"></button>
+    <button class="prog-dot" data-page="page-3" aria-label="Page 3"></button>
+    <button class="prog-dot" data-page="page-4" aria-label="Page 4"></button>
+    <button class="prog-dot" data-page="page-5" aria-label="Page 5"></button>
+    <button class="prog-dot" data-page="page-6" aria-label="Page 6"></button>
+  </nav>
+
+  <!-- Sparkles (body-level so they escape page stacking contexts) -->
+  <div class="sparkles-container" id="sparklesContainer"></div>
+
+  <!-- Reminder card popup (body-level so it's never clipped by page overflow) -->
+  <div class="card-popup-overlay" id="reminderPopupOverlay">
+    <div class="card-popup" id="reminderPopup">
+      <button class="popup-close" id="reminderPopupClose">✕</button>
+      <p class="popup-msg" id="reminderPopupMsg"></p>
+    </div>
+  </div>
+
+  <!-- Rest Mode overlay (body-level) -->
+  <div class="rest-mode-overlay" id="restModeOverlay">
+    <div class="rest-mode-box">
+      <div class="rest-mode-icon">💤</div>
+      <h2 class="rest-mode-title">REST MODE ACTIVATED!</h2>
+      <p class="rest-mode-msg">Untuk sementara, segala urusan akademik harap ditutup dulu. HAHAHA.</p>
+      <div class="rest-mode-divider"></div>
+      <p class="rest-mode-final">Okay, that's it!</p>
+      <p>Sekarang waktunya kumpulin energi lagi.</p>
+      <p class="italic-text">You've got this, but for now... just rest!</p>
+      <button class="btn-secondary" id="closeRestMode">close 🌿</button>
+    </div>
+  </div>
+
+  <!-- Confetti (body-level) -->
+  <div class="confetti-container" id="confettiContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
